@@ -1,0 +1,14 @@
+client_name,country,revenue,region,account_manager,status
+TechCorp Japan,Japan,95000.0,APAC,Alice Tan,Active
+MegaRetail Brazil,Brazil,72000.0,LATAM,Bruno Silva,Active
+EuroFinance AG,Germany,130000.0,EMEA,Chloe Dupont,Active
+SingaTrade Ltd,Singapore,88000.0,APAC,David Kim,Active
+,Nigeria,,Africa,Felix Okafor,Pending
+AusPower Co,Australia,61000.0,APAC,Grace Chen,Active
+NordicBank,Sweden,110000.0,EMEA,Isla Brown,Active
+,South Korea,99000.0,APAC,Hiro Nakamura,active
+LatinoHub,Mexico,,LATAM,Bruno Silva,pending
+GhanaGrow,Ghana,40000.0,Africa,James Osei,Active
+techcorp japan,JAPAN,95000.0,APAC,alice tan,ACTIVE
+EUROFINANCE AG,germany,130000.0,EMEA,CHLOE DUPONT,Active
+SingaTrade Ltd,singapore,88000.0,APAC,david kim,Active
